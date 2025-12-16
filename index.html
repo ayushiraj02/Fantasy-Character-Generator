@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fantasy Character Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+    <script type="importmap">
+      {
+        "imports": {
+          "react/": "https://esm.sh/react@^19.2.3/",
+          "react": "https://esm.sh/react@^19.2.3",
+          "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+          "@google/genai": "https://esm.sh/@google/genai@^1.33.0"
+        }
+      }
+    </script>
+    <style>
+      body {
+        /* "Ancient alchemist's workbench" texture */
+        background-image: url('https://www.transparenttextures.com/patterns/dark-wood.png');
+        background-color: #0f172a; /* fallback for bg-slate-900 */
+      }
+      .font-cinzel-decorative {
+        font-family: 'Cinzel Decorative', cursive;
+      }
+      .font-cinzel {
+        font-family: 'Cinzel', serif;
+      }
+      @keyframes subtle-glow {
+        0%, 100% {
+          box-shadow: 0 0 20px rgba(251, 191, 36, 0.2), 0 0 40px rgba(251, 191, 36, 0.1), inset 0 0 10px rgba(251, 191, 36, 0.1);
+          border-color: rgba(251, 191, 36, 0.3);
+        }
+        50% {
+          box-shadow: 0 0 30px rgba(251, 191, 36, 0.4), 0 0 60px rgba(251, 191, 36, 0.2), inset 0 0 15px rgba(251, 191, 36, 0.2);
+          border-color: rgba(251, 191, 36, 0.5);
+        }
+      }
+      .glowing-container {
+        animation: subtle-glow 6s infinite ease-in-out;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-900">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
